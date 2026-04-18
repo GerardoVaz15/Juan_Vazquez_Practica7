@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bbadeb7yj00b0"]
+
+[ext_resource type="Script" uid="uid://3f105jnj3s2w" path="res://npc.gd" id="1_xxcha"]
+[ext_resource type="PackedScene" uid="uid://lt23ucgcbxkx" path="res://Assets/Escenario/GLB format/character-oobi.glb" id="2_kh24r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ul7y6"]
+size = Vector3(1, 1.0314636, 0.7159424)
+
+[node name="NPC" type="CharacterBody3D" unique_id=493139789]
+script = ExtResource("1_xxcha")
+
+[node name="character-oobi2" parent="." unique_id=948979943 instance=ExtResource("2_kh24r")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=709887735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47297668, 0.016296387)
+shape = SubResource("BoxShape3D_ul7y6")
+
+[node name="Timer" type="Timer" parent="." unique_id=462523585]
+wait_time = 3.0
+autostart = true

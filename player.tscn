@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cdus3dot6a2gc"]
+
+[ext_resource type="Script" uid="uid://cbjndwsncf4wf" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://moji5q7biqtf" path="res://Assets/mochisuki/MochiSuki.glb" id="2_i3pqv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a202f"]
+size = Vector3(0.607666, 2.0743637, 0.66845703)
+
+[node name="Player" type="CharacterBody3D" unique_id=1023024888]
+script = ExtResource("1_onrkg")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=819640792]
+transform = Transform3D(-0.99999964, -3.5941186e-10, -0.0008202789, -0.00029077835, 0.9350611, 0.35448664, 0.00076701073, 0.35448673, -0.93506074, -0.002, 3, -3)
+fov = 49.07881
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1289244634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0015869141, 1.0766182, 0.16577148)
+shape = SubResource("BoxShape3D_a202f")
+
+[node name="MochiSuki" parent="." unique_id=1774232556 instance=ExtResource("2_i3pqv")]
+
+[editable path="MochiSuki"]
